@@ -1,0 +1,2 @@
+src_ip,dst_ip,length,src_ip_num,dst_ip_num,anomaly
+192.168.1.9,192.168.1.11,54,3232235785,3232235787,-1
